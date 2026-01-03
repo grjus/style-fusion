@@ -14,3 +14,11 @@ export interface GenerationResult {
   imageUrl?: string;
   error?: string;
 }
+
+export interface HistoryItem {
+  id: string;
+  imageUrl: string;
+  type: 'FUSION' | 'REFINEMENT';
+  prompt?: string;
+  timestamp: number;
+}

@@ -1,0 +1,5 @@
+{
+  "name": "StyleFusion AI",
+  "description": "Intelligently transfer features from one image to another using Gemini's multimodal capabilities.",
+  "requestFramePermissions": []
+}
